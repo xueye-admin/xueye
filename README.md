@@ -43,9 +43,12 @@
 
 #### 演示地址
 
-管理系统：https://edu.xueye.yuejike.com/tenant/auth/login  <br/>
-教师端：https://edu.xueye.yuejike.com/teacher <br/>
-家长端：https://edu.xueye.yuejike.com/parent <br/>
+管理后台：https://xueyeedu.yuejike.com/tenant/auth/login  <br/>
+销售后台：https://xueyeedu.yuejike.com/tenant/auth/login  <br/>
+教师PC端：https://xueyeedu.yuejike.com/tea/#/signin <br/>
+家长PC端：https://xueyeedu.yuejike.com/par/#/ <br/>
+家长APP安卓：https://www.pgyer.com/xueyejiazhangduan  <br/>
+学生APP安卓：https://www.pgyer.com/xueye-android <br/>
 前端技术体系：Vue3 + Nuxt3 + Vite6 + Vue-Router + Element-Plus + Pinia + Axios<br/>
 后端技术体系：Laravel + MySQL8 + Redis + Nginx + linux <br/>
 
